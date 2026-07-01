@@ -7,7 +7,6 @@ import Inscription from '../views/Inscription.vue';
 import APropos from '../views/APropos.vue';
 import Contact from '../views/Contact.vue';
 import Confirmation from '../views/Confirmation.vue';
-import Historique from '../views/Historique.vue';
 
 const routes = [
   { path: '/', name: 'Accueil', component: Accueil },
@@ -18,7 +17,6 @@ const routes = [
   { path: '/a-propos', name: 'APropos', component: APropos },
   { path: '/contact', name: 'Contact', component: Contact },
   { path: '/confirmation', name: 'Confirmation', component: Confirmation },
-  { path: '/historique', name: 'Historique', component: Historique },
   { path: '/:pathMatch(.*)*', name: 'NotFound', component: { template: '<h1 style="padding:50px;text-align:center;">404 - Page non trouvée</h1>' } }
 ];
 

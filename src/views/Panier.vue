@@ -103,7 +103,7 @@
       <div class="modal-contenu">
         <span class="modal-icon">🔐</span>
         <h3>Connexion requise</h3>
-        <p>Vous devez être connecté pour passer commande.</p>
+        <p>Vous devez être connecté(e) pour passer commande.</p>
         <div class="modal-boutons">
           <button @click="showModalConnexion = false" class="modal-btn modal-btn-annuler">
             Annuler

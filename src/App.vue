@@ -24,7 +24,6 @@
           <!-- NOUVEAUX LIENS -->
           <router-link to="/a-propos" class="nav-link">À propos</router-link>
           <router-link to="/contact" class="nav-link">Contact</router-link>
-          <router-link to="/historique" class="nav-link">Historique</router-link>
           
           <!-- Connexion / Utilisateur -->
           <router-link 
@@ -41,9 +40,6 @@
               Déconnexion
             </button>
           </span>
-          
-          <!-- MODE SOMBRE -->
-          <ThemeToggle />
         </div>
       </div>
     </nav>
@@ -58,7 +54,7 @@
       <div class="footer-container">
         <div class="footer-col">
           <h4>🛍️ MonShop</h4>
-          <p>Votre partenaire commerce depuis 2024</p>
+          <p>Votre partenaire commerce depuis debut 2026</p>
         </div>
         <div class="footer-col">
           <h4>Liens utiles</h4>
@@ -71,7 +67,6 @@
           <h4>Mon compte</h4>
           <router-link to="/connexion">Connexion</router-link>
           <router-link to="/inscription">Inscription</router-link>
-          <router-link to="/historique">Historique</router-link>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
@@ -81,7 +76,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2024 MonShop - Tous droits réservés</p>
+        <p>© 2026 MonShop</p>
       </div>
     </footer>
   </div>
@@ -92,7 +87,6 @@ import { ref, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import { usePanierStore } from './stores/panier';
 import { useUtilisateurStore } from './stores/utilisateur';
-import ThemeToggle from './components/ThemeToggle.vue';
 
 const router = useRouter();
 const panierStore = usePanierStore();

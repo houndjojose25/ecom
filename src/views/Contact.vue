@@ -20,7 +20,7 @@
             <span>📞</span>
             <div>
               <h4>Téléphone</h4>
-              <p>+229 01 23 45 67</p>
+              <p>+229 00 00 00 00</p>
             </div>
           </div>
           <div class="info">

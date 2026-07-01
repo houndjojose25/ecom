@@ -10,7 +10,7 @@
         <div class="section">
           <h2>Notre histoire</h2>
           <p>
-            MonShop est né en 2024 d'une idée simple : rendre le shopping en ligne 
+            MonShop est né en 2026 d'une idée simple : rendre le shopping en ligne 
             accessible, fiable et agréable pour tous. Ce qui a commencé comme un petit 
             projet est devenu une plateforme qui connecte des milliers de clients 
             à des produits de qualité.
@@ -52,17 +52,17 @@
           <div class="grille-equipe">
             <div class="membre">
               <span>👨‍💼</span>
-              <h3>Jean Dupont</h3>
+              <h3>José Blessed</h3>
               <p>Fondateur & CEO</p>
             </div>
             <div class="membre">
               <span>👩‍💻</span>
-              <h3>Marie Martin</h3>
+              <h3>GUIDO-LOKOSSOU Olympe</h3>
               <p>Responsable produit</p>
             </div>
             <div class="membre">
               <span>👨‍🎨</span>
-              <h3>Pierre Durand</h3>
+              <h3>Pierre Bismark</h3>
               <p>Designer</p>
             </div>
           </div>
